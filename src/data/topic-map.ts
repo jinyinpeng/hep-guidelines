@@ -544,6 +544,7 @@ export const TOPIC_OF: Record<string, string> = {
 
   /* ---------------- 麻醉科 ---------------- */
   'cn-difficult-airway': 'airway',
+  'asa-fasting-2023': 'airway',
   'cn-geriatric-anesthesia': 'monitoring',
   'cn-perioperative-blood': 'blood',
   'cn-ponv-consensus': 'ponv',
