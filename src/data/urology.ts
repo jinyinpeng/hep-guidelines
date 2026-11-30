@@ -39,6 +39,57 @@ export const UROLOGY: Guideline[] = [
     ],
   },
   {
+    id: 'eau-urolithiasis-2026',
+    title: 'EAU 尿石症指南（2026 版）',
+    short: 'EAU 尿石症指南 2026',
+    org: '欧洲泌尿外科学会（EAU）尿石症指南专家组',
+    region: 'intl',
+    dept: 'urology',
+    year: 2026,
+    latest: true,
+    tags: ['尿石症', '药物排石', 'α 受体阻滞剂', '体外冲击波碎石', '代谢评估'],
+    summary: '2026 年 3 月限文更新，明确 α 受体阻滞剂用于 5–10 mm 远端输尿管结石的强推荐，并更新肾绞痛、碎石取石与复发预防。',
+    ref: 'EAU Guidelines on Urolithiasis, limited text update March 2026',
+    url: 'https://d56bochluxqnz.cloudfront.net/documents/full-guideline/EAU-Guidelines-on-Urolithiasis-2026.pdf',
+    grading: '推荐强度 强/弱 + 证据级别 1a–4',
+    sections: [
+      {
+        title: '诊断与肾绞痛',
+        points: [
+          { t: '急性腰腹痛首选超声初筛，必要时以非增强 CT 确认结石。', tag: '影像', key: true },
+          { t: '肾绞痛一线镇痛为非甾体抗炎药（NSAIDs）。', tag: '镇痛', key: true },
+          { t: '合并发热、感染或梗阻性脓肾需紧急引流（输尿管支架或经皮肾造瘘）。', tag: '急症', key: true },
+        ],
+      },
+      {
+        title: '药物排石（MET）',
+        points: [
+          { t: '对 5–10 mm 的远端输尿管结石，推荐使用 α 受体阻滞剂行药物排石（强推荐）。', tag: '强推荐', key: true },
+          { t: '小于 5 mm 的结石自然排出率约 30%–40%，可不常规使用药物排石。', tag: '观察', key: true },
+          { t: '结石大于 10 mm 或合并明显梗阻、感染时不宜单纯观察，应积极干预。', tag: '干预', key: true },
+        ],
+      },
+      {
+        title: '手术方式选择',
+        points: [
+          { t: '肾结石 ≤1 cm 可首选体外冲击波碎石；1–2 cm 可选冲击波碎石或输尿管软镜。', tag: '肾结石', key: true },
+          { t: '肾结石 >2 cm 或下盏复杂结石优先经皮肾镜取石。', tag: '经皮肾镜', key: true },
+          { t: '输尿管结石 >10 mm 或冲击波碎石失败者可选输尿管镜碎石。', tag: '输尿管镜', key: true },
+          { t: '服用抗栓药物者需按药物类型与手术出血风险决定停药与桥接策略。', tag: '抗栓', key: true },
+        ],
+      },
+      {
+        title: '代谢评估与复发预防',
+        points: [
+          { t: '复发或复杂性结石应行结石成分分析与代谢评估。', tag: '评估', key: true },
+          { t: '一般预防：增加饮水量使尿量达到约 2.5 L/d，限制钠盐与动物蛋白，保持适量钙摄入。', tag: '生活方式', key: true },
+          { t: '高钙尿症可选用噻嗪类利尿剂，高尿酸血症可用别嘌醇，低枸橼酸尿可用枸橼酸盐。', tag: '药物预防', key: true },
+          { t: '按结石成分制定个体化的饮食与药物预防方案，并定期随访复发情况。', tag: '随访' },
+        ],
+      },
+    ],
+  },
+  {
     id: 'cn-eswl-2024',
     title: '体外冲击波碎石术中国专家共识（2024）',
     short: '体外冲击波碎石共识 2024',

@@ -115,6 +115,55 @@ export const PSYCHIATRY: Guideline[] = [
       },
     ],
   },
+  {
+    id: 'apa-schizophrenia-2021',
+    title: 'APA 精神分裂症治疗实践指南（第三版，2021）',
+    short: 'APA 精神分裂症指南 2021',
+    org: '美国精神医学学会（APA）',
+    region: 'intl',
+    dept: 'psychiatry',
+    year: 2021,
+    latest: true,
+    tags: ['抗精神病药', '氯氮平', '代谢监测', '长效针剂', '心理社会干预'],
+    summary: '以循证推荐给出精神分裂症的评估、药物治疗与心理社会干预框架，强调单药、氯氮平与代谢监测。',
+    ref: 'APA Practice Guideline for the Treatment of Patients With Schizophrenia, Third Edition (2021)',
+    url: 'https://www.appi.org/products/apa-practice-guidelines/american-psychiatric-association-practice-guid-(7)',
+    sections: [
+      {
+        title: '评估与治疗计划',
+        points: [
+          { t: '初诊应完成精神症状、躯体共病、物质使用、功能水平与风险评估。', tag: '评估', key: true },
+          { t: '制定个体化治疗计划，纳入患者偏好、家庭支持与社会资源。', tag: '计划', key: true },
+          { t: '强调治疗联盟与共享决策，持续评估疗效与不良反应。', tag: '原则', key: true },
+        ],
+      },
+      {
+        title: '药物治疗',
+        points: [
+          { t: '首选第二代抗精神病药并优先单药治疗，剂量个体化、逐步调整。', tag: '一线', key: true },
+          { t: '至少两种抗精神病药足量足疗程无效者，推荐使用氯氮平。', tag: '难治', key: true },
+          { t: '氯氮平使用前及使用期间需监测血常规，警惕粒细胞缺乏。', tag: '安全', key: true },
+          { t: '长效针剂适用于依从性差或反复复发者。', tag: '依从性', key: true },
+          { t: '定期监测体重、腰围、血糖、血脂与心电图，管理代谢不良反应与迟发性运动障碍。', tag: '监测', key: true },
+        ],
+      },
+      {
+        title: '心理社会干预与康复',
+        points: [
+          { t: '推荐认知行为治疗、家庭干预、社交技能训练与支持性就业等心理社会干预。', tag: '干预', key: true },
+          { t: '首发患者应接受协调专科照护（coordinated specialty care）。', tag: '首发', key: true },
+          { t: '强调躯体健康管理与戒烟干预，缩小精神疾病患者的健康差距。', tag: '躯体健康' },
+        ],
+      },
+      {
+        title: '特殊人群',
+        points: [
+          { t: '青少年、老年与妊娠期患者用药需权衡证据与风险，个体化选择。', tag: '特殊人群' },
+          { t: '合并物质使用障碍者应整合精神与成瘾治疗。', tag: '共病', key: true },
+        ],
+      },
+    ],
+  },
 
   /* ================= 双相障碍 ================= */
   {
